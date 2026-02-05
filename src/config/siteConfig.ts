@@ -30,13 +30,7 @@ export const siteConfig: SiteConfig = {
   yourName: "Your Secret Admirer",
   
   // 📝 Your heartfelt love letter
-  loveLetter: `From the moment I met you, my world became brighter. Every laugh we share, every moment together, feels like a beautiful dream I never want to wake up from.
-
-You are my sunshine on cloudy days, my comfort when times are hard, and my greatest adventure. Your smile lights up my entire universe.
-
-I can't imagine my life without you by my side. You make every ordinary moment extraordinary, and I fall more in love with you each passing day.
-
-So here I am, asking you to be my Valentine — not just today, but for all the days to come.`,
+  loveLetter: `From the moment I met you, my world became brighter. Every laugh we share, every moment together, `,
   
   // 📸 Your favorite photos together (replace with your own!)
   photos: [
@@ -66,14 +60,14 @@ So here I am, asking you to be my Valentine — not just today, but for all the 
 
 // 😅 Funny reasons when she clicks "No"
 export const noButtonReasons = [
-  "Are you sure? My heart will cry 😭",
-  "Even the stars are judging you 🌌",
-  "I bought chocolates already 🍫",
-  "This website took effort, please reconsider 😭",
-  "Your smile is loading… don't cancel it 😌",
-  "My heart just did a sad flip 💔",
-  "The universe is disappointed 🪐",
-  "Even my code is crying now 😢",
-  "Pretty please with a cherry on top? 🍒",
-  "I promise unlimited cuddles! 🤗"
+  "Are you sure? My heart just skipped a beat 😢",
+  "Okay but… what about our future coffee dates? ☕",
+  "That ‘No’ hurt more than leg day 💔",
+  "I already told my mom about you 😭",
+  "Plot twist: You actually meant YES 😌",
+  "Even Netflix wants us to watch together 🎬",
+  "My hoodie is already yours, you know 👕",
+  "The universe shipped us… don’t fight destiny ✨",
+  "I practiced saying your name today 🫶",
+  "Last chance… I brought chocolates 🍫",
 ];
